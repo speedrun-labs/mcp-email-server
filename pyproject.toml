@@ -23,7 +23,7 @@ mcp-mail = "mcp_mail.main:cli"
 
 [project.optional-dependencies]
 dev = [
-    "pytest==9.0.2",
+    "pytest==9.0.3",
     "pytest-asyncio==1.3.0",
     "httpx==0.28.1",
     "aiosmtpd==1.4.6",
